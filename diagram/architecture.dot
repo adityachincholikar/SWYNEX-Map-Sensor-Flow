@@ -1,0 +1,7 @@
+digraph G { rankdir=TB; node [shape=box, style="rounded,filled", fontname="Helvetica", fillcolor="#dbeafe"]; edge [fontname="Helvetica", fontsize=10];
+ s [label="Energy sensor\n(watts, voltage)", fillcolor="#eeeeee"]; e [label="ESP32 edge node\nadds timestamp + sensor_id", fillcolor="#eeeeee"];
+ m [label="MQTT broker", fillcolor="#eeeeee"]; v [label="Validation\n(pipeline.py)"]; r [label="Rejected log\n(rejected.csv)"];
+ d [label="SQLite storage\n(energy.db)"]; h [label="Dashboard\n(dashboard.html)"]; c [label="practice-data.csv\n(simulated readings)"];
+ s -> e [label="signal", style=dashed]; e -> m [label="Wi-Fi", style=dashed]; m -> v [label="subscribe", style=dashed];
+ c -> v [label="used in this simulation"]; v -> d [label="valid"]; v -> r [label="invalid"]; d -> h [label="query"];
+ key [shape=note, fillcolor=white, label="Blue / solid = implemented\nGrey / dashed = design only"]; }

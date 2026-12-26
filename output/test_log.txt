@@ -1,0 +1,3 @@
+T01 Normal input [T01_normal.csv] input '2026-01-01T08:00:00Z,SENSOR-001,368,9,open' | expected stored=1, on_dashboard=True, reason='' | observed stored=1, on_dashboard=True, reason='' | PASS
+T02 Missing or empty input [T02_missing.csv] input '2026-01-01T09:00:00Z,SENSOR-002,,11,pending' | expected stored=0, on_dashboard=False, reason='missing watts' | observed stored=0, on_dashboard=False, reason='missing watts' | PASS
+T03 Constraint violation [T03_violation.csv] input '2026-01-01T10:00:00Z,SENSOR-003,-50,10,open' | expected stored=0, on_dashboard=False, reason='watts outside 0-500' | observed stored=0, on_dashboard=False, reason='watts outside 0-500' | PASS

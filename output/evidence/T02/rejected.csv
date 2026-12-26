@@ -1,0 +1,2 @@
+line,timestamp,sensor_id,watts,voltage,status,rejection_reason
+2,2026-01-01T09:00:00Z,SENSOR-002,,11,pending,missing watts

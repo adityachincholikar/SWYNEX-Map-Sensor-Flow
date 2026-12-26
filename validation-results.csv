@@ -1,0 +1,4 @@
+test_id,test_case,input,expected,observed,pass_fail,evidence
+T01,Normal input,"2026-01-01T08:00:00Z,SENSOR-001,368,9,open","stored=1, on_dashboard=True, reason=''","stored=1, on_dashboard=True, reason=''",PASS,output/test_log.txt; output/evidence/T01/
+T02,Missing or empty input,"2026-01-01T09:00:00Z,SENSOR-002,,11,pending","stored=0, on_dashboard=False, reason='missing watts'","stored=0, on_dashboard=False, reason='missing watts'",PASS,output/test_log.txt; output/evidence/T02/
+T03,Constraint violation,"2026-01-01T10:00:00Z,SENSOR-003,-50,10,open","stored=0, on_dashboard=False, reason='watts outside 0-500'","stored=0, on_dashboard=False, reason='watts outside 0-500'",PASS,output/test_log.txt; output/evidence/T03/
